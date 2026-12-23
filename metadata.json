@@ -1,0 +1,5 @@
+{
+  "name": "DataBridge",
+  "description": "API integration and data transformation workbench with live HTTP testing, schema mapping, and format conversion.",
+  "requestFramePermissions": []
+}
